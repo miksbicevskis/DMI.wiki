@@ -1,1 +1,1 @@
-DataCamp screenshot[](https://imgur.com/a/q9kvS)
+DataCamp screenshot: https://imgur.com/a/q9kvS
