@@ -1,3 +1,4 @@
  1. https://imgur.com/a/q9kvS[DataCamp screenshot]
  2. https://www.sharelatex.com/project/5a83ec57b4f2a724a08935fc[1.Latex mājasdarbs]
  3. https://www.sharelatex.com/project/5a8d14479873c15839fddf75[2.Latex mājasdarbs]
+ 4. https://www.sharelatex.com/project/5a964dc82412df2f0515774b[3.Latex report standalone]
