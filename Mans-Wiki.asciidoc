@@ -1,3 +1,3 @@
-^(DataCamp screenshot: https://imgur.com/a/q9kvS)
-^(1.Latex mājasdarbs: https://www.sharelatex.com/project/5a83ec57b4f2a724a08935fc)
-^(2.Latex mājasdarbs: https://www.sharelatex.com/project/5a8d14479873c15839fddf75)
+DataCamp screenshot: https://imgur.com/a/q9kvS[DataCamp screenshot]
+1.Latex mājasdarbs: https://www.sharelatex.com/project/5a83ec57b4f2a724a08935fc[1.Latex mājasdarbs]
+2.Latex mājasdarbs: https://www.sharelatex.com/project/5a8d14479873c15839fddf75[2.Latex mājasdarbs]
